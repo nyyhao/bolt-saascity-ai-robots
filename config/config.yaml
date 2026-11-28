@@ -1,0 +1,16 @@
+# Configuration for saascity/bolt-ai-robots
+# Copy to config/extensions/saascity-boltairobots.yaml to customize.
+
+enabled: true
+
+# Options: allow-search-block-training | allow-all | block-all
+preset: allow-search-block-training
+
+disallow_paths:
+  - /bolt/
+  - /thumbs/
+
+sitemap_url: ''
+
+# Optional per-agent overrides: allow | block
+overrides: {}

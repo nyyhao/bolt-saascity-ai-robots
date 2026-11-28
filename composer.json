@@ -1,0 +1,47 @@
+{
+    "name": "saascity/bolt-ai-robots",
+    "description": "Bolt CMS 5 extension that generates and serves clean AI crawler robots.txt directives (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot) with YAML preset configuration.",
+    "type": "bolt-extension",
+    "license": "MIT",
+    "homepage": "https://saascity.io/free-tools/robots-txt-generator",
+    "keywords": [
+        "bolt",
+        "bolt-cms",
+        "bolt-extension",
+        "robots-txt",
+        "ai-crawlers",
+        "gptbot",
+        "claudebot",
+        "perplexitybot",
+        "seo"
+    ],
+    "authors": [
+        {
+            "name": "SaaSCity",
+            "homepage": "https://saascity.io"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/nyyhao/bolt-saascity-ai-robots/issues",
+        "source": "https://github.com/nyyhao/bolt-saascity-ai-robots",
+        "docs": "https://saascity.io/free-tools/robots-txt-generator"
+    },
+    "require": {
+        "php": "^8.1",
+        "bolt/core": "^5.0",
+        "symfony/event-dispatcher": "^5.4 || ^6.4",
+        "symfony/http-foundation": "^5.4 || ^6.4",
+        "symfony/http-kernel": "^5.4 || ^6.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "SaaSCity\\BoltAiRobots\\": "src/"
+        }
+    },
+    "extra": {
+        "entrypoint": "SaaSCity\\BoltAiRobots\\Extension"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
